@@ -1,0 +1,8 @@
+{
+  "appId": "com.carofood.pos",
+  "appName": "CARO FOOD POS",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
